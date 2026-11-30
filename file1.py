@@ -1,1 +1,0 @@
-proint('ligne1')
